@@ -177,6 +177,7 @@ variable "policy" {
       Principal = any
       Action    = list(string)
       Resource  = list(string)
+      Condition = optional(any)
     }))
   })
   description = "Policy document. For more information about building AWS IAM policy documents with Terraform, see the [AWS IAM Policy Document Guide](https://learn.hashicorp.com/tutorials/terraform/aws-iam-policy). Write every `Principal` as an object, e.g. `{ SCW = \"*\" }` for public access, so that statements can be mixed."
